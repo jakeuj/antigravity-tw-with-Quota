@@ -1,0 +1,20 @@
+# 日誌與暫存輸出
+last_run.log
+*.log
+*.tmp
+
+# 備份與二進位打包檔
+*.asar
+*.asar.bak
+backups/
+
+# 相依套件與環境敏感檔
+node_modules/
+.env
+.env.*
+
+# 作業系統雜項
+.DS_Store
+Thumbs.db
+desktop.ini
+
