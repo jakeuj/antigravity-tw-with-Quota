@@ -44,7 +44,7 @@ git --version
 
 ## 步驟 2：取得或確認整合專案目錄
 
-以下以 `<REPO_DIR>` 代表本專案解壓／複製後的本機目錄（若使用者未提供且尚未下載，預設可下載至 `$env:USERPROFILE\Desktop\antigravity-tw-with-meter`）：
+以下以 `<REPO_DIR>` 代表本專案解壓／複製後的本機目錄（若使用者未提供且尚未下載，預設可下載至 `$env:USERPROFILE\Desktop\antigravity-tw-with-Quota`）：
 
 - **優先使用 Git**：
   ```powershell
@@ -53,10 +53,10 @@ git --version
 - **若無 Git 或環境受限，改用 GitHub ZIP 下載解壓**（不要求使用者安裝 Git）：
   ```powershell
   $zipUrl = "<使用者的_REPO_URL>/archive/refs/heads/main.zip"
-  $tmpZip = Join-Path $env:TEMP "antigravity-tw-with-meter.zip"
+  $tmpZip = Join-Path $env:TEMP "antigravity-tw-with-Quota.zip"
   Invoke-WebRequest -Uri $zipUrl -OutFile $tmpZip -UseBasicParsing
   Expand-Archive -Path $tmpZip -DestinationPath $env:TEMP -Force
-  # 將解壓後的 antigravity-tw-with-meter-main 移至 <REPO_DIR>
+  # 將解壓後的 antigravity-tw-with-Quota-main 移至 <REPO_DIR>
   ```
 
 ---
